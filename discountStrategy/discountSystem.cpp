@@ -77,7 +77,7 @@ class DiscountFactory {
 class Cart {
     public:
     vector<Item*> items;
-    DiscountFactory* df = new DiscountFactory();
+    DiscountFactory* df;
     DiscountStrategies* ds = new NoDiscount();
     void addItem(Item* i) {
         items.push_back(i);
